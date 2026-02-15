@@ -1,0 +1,16 @@
+{
+  "search": "Search country...",
+  "all": "All",
+  "africa": "Africa",
+  "asia": "Asia",
+  "europe": "Europe",
+  "americas": "Americas",
+  "oceania": "Oceania",
+  "population": "Population",
+  "region": "Region",
+  "capital": "Capital",
+  "border": "Border Countries",
+  "back": "Back",
+  "noBorder": "No border countries",
+  "dark": "Dark / Light"
+}
