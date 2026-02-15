@@ -1,17 +1,13 @@
 import { useEffect, useState } from "react";
-import Navbar from "../components/Navbar";
 import CountryCard from "../components/CountryCard";
 import Pagination from "../components/Pagination";
 
-export default function Home() {
+export default function Home({ search, region }) {
   const [countries, setCountries] = useState([]);
-  const [search, setSearch] = useState("");
-  const [region, setRegion] = useState("All");
   const [page, setPage] = useState(1);
   const limit = 12;
-
   useEffect(() => {
-   fetch("https://restcountries.com/v3.1/all")
+    fetch("https://restcountries.com/v3.1/all")
       .then(res => res.json())
       .then(data => setCountries(data));
   }, []);
@@ -26,7 +22,6 @@ export default function Home() {
 
   return (
     <>
-      <Navbar setSearch={setSearch} setRegion={setRegion} />
       <div className="p-6 grid grid-cols-1 md:grid-cols-4 gap-6">
         {current.map(c => <CountryCard key={c.cca3} country={c} />)}
       </div>
